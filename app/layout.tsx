@@ -10,6 +10,11 @@ export const metadata: Metadata = {
   title: 'Abel Legesse | Software Engineer Portfolio',
   description: 'Building Digital Architectures that Matter. Software Engineer specializing in high-performance Full-Stack and Mobile applications.',
   generator: 'v0.app',
+  icons: {
+    icon: '/hero_portfolio.jpg',
+    shortcut: '/hero_portfolio.jpg',
+    apple: '/hero_portfolio.jpg',
+  },
 }
 
 export default function RootLayout({
