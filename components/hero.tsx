@@ -9,14 +9,20 @@ export default function Hero() {
 
       <div className="max-w-7xl mx-auto px-12 grid grid-cols-1 md:grid-cols-2 gap-12 items-center relative z-10">
         <div className="space-y-6">
-          <div className="space-y-2">
-            <span className="font-label text-primary uppercase tracking-[0.2em] text-sm font-bold">Senior Full-Stack & Mobile App Developer</span>
+          <div className="space-y-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-container border border-primary/20 text-xs font-label text-primary">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+              <span>Open to Remote &amp; Full-Time · Available Across All Time Zones</span>
+            </div>
+            <div>
+              <span className="font-label text-primary uppercase tracking-[0.2em] text-sm font-bold block">Software Engineer | Full-Stack &amp; Mobile Developer</span>
+            </div>
             <h1 className="font-headline text-6xl md:text-7xl font-bold text-white leading-tight">
               Abel Legesse
             </h1>
           </div>
           <p className="font-body text-on-surface-variant text-lg leading-relaxed font-medium">
-            Senior software engineer delivering end-to-end web and mobile products — architecting scalable microservices, designing high-performance APIs, and building polished cross-platform mobile apps. Focused on reliability, observability, and shipping user-centered solutions.
+            Results-oriented Software Engineer specializing in architecting complex, scalable systems with Microservices, Clean Architecture, and Kafka — and shipping production-grade web &amp; mobile applications with Flutter, React, Next.js, Angular, Nest.js, and Laravel.
           </p>
 
           <div className="flex flex-col sm:flex-row items-stretch sm:items-center w-full space-y-4 sm:space-y-0 sm:space-x-6">

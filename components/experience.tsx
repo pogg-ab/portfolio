@@ -23,9 +23,9 @@ export default function Experience() {
                   <div className="rounded-xl bg-surface-container-low/60 border border-outline-variant/10 p-6 shadow-lg backdrop-blur-sm">
                     <div className="flex items-start justify-between">
                       <div>
-                        <div className="text-xs font-semibold text-accent">JUNE 2023 — AUG 2023 · Addis Ababa</div>
-                        <h4 className="text-xl font-bold text-white mt-2">Full-stack Developer Intern</h4>
-                        <div className="text-sm text-on-surface-variant font-medium">Minister of Innovation</div>
+                        <div className="text-xs font-semibold text-accent">2023 · Addis Ababa, Ethiopia</div>
+                        <h4 className="text-xl font-bold text-white mt-2">Software Engineer Intern</h4>
+                        <div className="text-sm text-on-surface-variant font-medium">Ministry of Innovation</div>
                       </div>
                     </div>
 
@@ -78,29 +78,29 @@ export default function Experience() {
 
                   <div className="rounded-xl bg-surface-container-low/60 border border-outline-variant/10 p-6 shadow-lg backdrop-blur-sm">
                     <div>
-                      <div className="text-xs font-semibold text-accent">JUNE 2024 — Present · Addis Ababa</div>
-                      <h4 className="text-xl font-bold text-white mt-2">Full Stack Engineer / Mobile Application Developer</h4>
+                      <div className="text-xs font-semibold text-accent">2024 — Present · Addis Ababa, Ethiopia</div>
+                      <h4 className="text-xl font-bold text-white mt-2">Software Engineer (Full-Stack &amp; Mobile)</h4>
                       <div className="text-sm text-on-surface-variant font-medium">Skylink Technologies</div>
                     </div>
 
-                    <p className="mt-4 text-on-surface-variant/90 leading-relaxed">Working on Skylink's microservices platform and companion Flutter app. Responsibilities span frontend, backend, mobile, and deployment.</p>
+                    <p className="mt-4 text-on-surface-variant/90 leading-relaxed">Architecting scalable microservices, event-driven backends, and production-grade web &amp; mobile applications across Skylink Technologies.</p>
 
                     <ul className="mt-4 space-y-3 list-none text-on-surface-variant/80">
                       <li className="flex items-start">
                         <span className="mr-3 mt-1 text-accent">•</span>
-                        <span><strong>Frontend:</strong> React, TypeScript, Tailwind for responsive, accessible UIs.</span>
+                        <span><strong>Frontend &amp; Mobile:</strong> React, Next.js, Angular, Redux, Tailwind CSS, and Flutter (Provider, Riverpod).</span>
                       </li>
                       <li className="flex items-start">
                         <span className="mr-3 mt-1 text-accent">•</span>
-                        <span><strong>Microservices:</strong> Node.js services & REST APIs for telemetry and user management.</span>
+                        <span><strong>Microservices &amp; Backend:</strong> Nest.js, Node.js, Laravel, Express, Clean Architecture, and Kafka event-driven systems.</span>
                       </li>
                       <li className="flex items-start">
                         <span className="mr-3 mt-1 text-accent">•</span>
-                        <span><strong>DB & Performance:</strong> PostgreSQL tuning, Redis caching to reduce latency.</span>
+                        <span><strong>DB &amp; Performance:</strong> PostgreSQL, MySQL, MongoDB, and Redis caching to reduce latency.</span>
                       </li>
                       <li className="flex items-start">
                         <span className="mr-3 mt-1 text-accent">•</span>
-                        <span><strong>DevOps:</strong> CI/CD with GitHub Actions, Docker, and Kubernetes manifests.</span>
+                        <span><strong>Cloud &amp; DevOps:</strong> AWS, Amazon S3, Azure, Docker, CI/CD, NGINX, Hostinger, and Senior VPS &amp; cPanel deployment.</span>
                       </li>
                     </ul>
                   </div>
@@ -118,7 +118,7 @@ export default function Experience() {
             <div className="flex items-start space-x-4">
               <div className="w-3 h-3 rounded-full bg-outline-variant/30 mt-2" />
               <div>
-                <div className="text-xs font-semibold text-accent">BSc Software Engineering</div>
+                <div className="text-xs font-semibold text-accent">BSc Software Engineering · Exp. 2025</div>
                 <h4 className="text-xl font-bold text-white mt-1">Adama Science and Technology University</h4>
                 <div className="text-sm text-on-surface-variant font-medium">Adama, Ethiopia</div>
 

@@ -9,16 +9,44 @@ export default function Contact() {
     email: '',
     message: ''
   })
+  const [status, setStatus] = useState<'idle' | 'submitting' | 'sent' | 'mailto' | 'error'>('idle')
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target
     setFormData(prev => ({ ...prev, [name]: value }))
   }
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
-    console.log('Form submitted:', formData)
-    setFormData({ name: '', email: '', message: '' })
+    setStatus('submitting')
+
+    try {
+      const res = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      })
+      const data = await res.json()
+
+      if (!res.ok) {
+        setStatus('error')
+        return
+      }
+
+      if (data.sent) {
+        setStatus('sent')
+        setFormData({ name: '', email: '', message: '' })
+        return
+      }
+
+      const subject = encodeURIComponent(`Portfolio Inquiry from ${formData.name}`)
+      const body = encodeURIComponent(`From: ${formData.name} (${formData.email})\n\n${formData.message}`)
+      window.location.href = `mailto:abellegesse29@gmail.com?subject=${subject}&body=${body}`
+      setStatus('mailto')
+      setFormData({ name: '', email: '', message: '' })
+    } catch {
+      setStatus('error')
+    }
   }
 
   return (
@@ -39,7 +67,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs font-label text-on-surface-variant uppercase tracking-widest">Phone</p>
-                  <p className="text-white font-bold">+251 941 291 766</p>
+                  <a href="tel:+251941291766" className="text-white font-bold hover:text-primary transition-colors">+251 941 291 766</a>
                 </div>
               </div>
 
@@ -49,7 +77,7 @@ export default function Contact() {
                 </div>
                 <div>
                   <p className="text-xs font-label text-on-surface-variant uppercase tracking-widest">Email</p>
-                  <p className="text-white font-bold">abellegesse29@gmail.com</p>
+                  <a href="mailto:abellegesse29@gmail.com" className="text-white font-bold hover:text-primary transition-colors">abellegesse29@gmail.com</a>
                 </div>
               </div>
 
@@ -58,14 +86,14 @@ export default function Contact() {
                   <MapPin size={20} />
                 </div>
                 <div>
-                  <p className="text-xs font-label text-on-surface-variant uppercase tracking-widest">Location</p>
-                  <p className="text-white font-bold">Addis Ababa, Ethiopia</p>
+                  <p className="text-xs font-label text-on-surface-variant uppercase tracking-widest">Location &amp; Availability</p>
+                  <p className="text-white font-bold">Addis Ababa, Ethiopia · Available Across All Time Zones (Remote &amp; Local)</p>
                 </div>
               </div>
             </div>
 
             <div className="flex space-x-4 pt-4">
-              <a href="https://linkedin.com/in/abel-legesse-b9886428b" target="_blank" className="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container text-on-surface-variant hover:text-primary transition-colors border border-outline-variant/10">
+              <a href="https://linkedin.com/in/abel-legesse-pog" target="_blank" className="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container text-on-surface-variant hover:text-primary transition-colors border border-outline-variant/10">
                 <Linkedin size={20} />
               </a>
               <a href="https://github.com/pogg-ab" target="_blank" className="w-12 h-12 flex items-center justify-center rounded-full bg-surface-container text-on-surface-variant hover:text-primary transition-colors border border-outline-variant/10">
@@ -114,11 +142,21 @@ export default function Contact() {
               </div>
               <button
                 type="submit"
-                className="w-full signature-glow text-on-primary-fixed font-bold py-4 rounded-xl hover:scale-[1.02] active:scale-95 transition-all shadow-lg flex items-center justify-center space-x-2"
+                disabled={status === 'submitting'}
+                className="w-full signature-glow text-on-primary-fixed font-bold py-4 rounded-xl hover:scale-[1.02] active:scale-95 transition-all shadow-lg flex items-center justify-center space-x-2 disabled:opacity-60"
               >
-                <span>Send Message</span>
+                <span>{status === 'submitting' ? 'Sending...' : 'Send Message'}</span>
                 <Send size={18} />
               </button>
+              {status === 'sent' && (
+                <p className="text-sm text-emerald-400 text-center">Message sent successfully! I&apos;ll get back to you soon.</p>
+              )}
+              {status === 'mailto' && (
+                <p className="text-sm text-primary text-center">Opening your email client to send directly to abellegesse29@gmail.com.</p>
+              )}
+              {status === 'error' && (
+                <p className="text-sm text-red-400 text-center">Something went wrong. Please email me directly at abellegesse29@gmail.com.</p>
+              )}
             </form>
           </div>
         </div>

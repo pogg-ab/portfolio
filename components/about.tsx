@@ -10,15 +10,15 @@ export default function About() {
 
         <div>
           <p className="text-on-surface-variant text-lg leading-relaxed font-medium">
-            I’m Abel Legesse — a results-driven Software Engineer who designs and delivers reliable, scalable systems and delightful cross-platform applications. I blend backend architecture, event-driven patterns, and a product-minded approach to build solutions that are maintainable, observable, and ready for production.
+            I’m Abel Legesse — a results-oriented Software Engineer specializing in architecting complex, scalable systems. I have proven expertise in Microservices, Clean Architecture, and event-driven patterns with Kafka.
           </p>
 
           <p className="mt-4 text-on-surface-variant text-lg leading-relaxed font-medium">
-            My expertise spans microservices and event-driven architectures (Kafka), API design with Nest.js and Laravel, and mobile/web development with Flutter and React/Next.js. I focus on performance and resilience using Redis caching, PostgreSQL, and pragmatic CI/CD workflows for consistent deployments across VPS and cloud providers.
+            My experience spans end-to-end delivery of multiple production-grade mobile and web applications using Flutter, React, Next.js, Angular, Nest.js, and Laravel, backed by PostgreSQL, MongoDB, MySQL, and Redis.
           </p>
 
           <p className="mt-4 text-on-surface-variant text-lg leading-relaxed font-medium">
-            In recent projects I’ve architected large-scale backends, implemented Kafka-based event communication, and improved API response times and reliability through caching and indexing strategies. I prioritize clear APIs, automated delivery, and measurable impact — reducing latency and improving developer productivity.
+            On the infrastructure side, I bring senior-level proficiency in VPS and cPanel deployment, server management, NGINX, Docker, CI/CD, and cloud infrastructure across AWS (including Amazon S3) and Azure.
           </p>
 
           <p className="mt-4 text-on-surface-variant text-lg leading-relaxed font-medium">

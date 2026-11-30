@@ -1,30 +1,30 @@
-import { Layers, Database, Globe, Smartphone, Cloud, HardDrive, Code2 } from 'lucide-react'
+import { Layers, Database, Globe, Smartphone, Cloud, HardDrive, Code2, ShieldCheck } from 'lucide-react'
 
 const skills = [
     {
         name: 'Architecture',
         icon: <Layers size={24} />,
-        details: 'Microservices · Clean Architecture · Event-driven systems',
+        details: 'Microservices · Clean Architecture · Event-Driven (Kafka, Redis)',
     },
     {
         name: 'Backend',
         icon: <Database size={24} />,
-        details: 'Node.js, Nest.js, Laravel · REST & GraphQL',
+        details: 'Node.js · Nest.js · Laravel · Express · REST APIs · GraphQL',
     },
     {
         name: 'Frontend',
         icon: <Code2 size={24} />,
-        details: 'React · Next.js · TypeScript · Tailwind CSS',
+        details: 'React · Next.js · Angular · Redux · Tailwind CSS',
     },
     {
         name: 'Mobile',
         icon: <Smartphone size={24} />,
-        details: 'Flutter (Provider / Riverpod) · Cross-platform UX',
+        details: 'Flutter (Provider, Riverpod) · React Native',
     },
     {
-        name: 'Cloud & DevOps',
+        name: 'Cloud / DevOps',
         icon: <Cloud size={24} />,
-        details: 'Docker · CI/CD · Azure · NGINX · Deployment',
+        details: 'AWS · Amazon S3 · Docker · Azure · CI/CD · NGINX · Hostinger · Senior VPS & cPanel Deployment',
     },
     {
         name: 'Databases',
@@ -32,9 +32,14 @@ const skills = [
         details: 'PostgreSQL · MongoDB · MySQL · Redis',
     },
     {
-        name: 'Languages & Tools',
+        name: 'Languages',
         icon: <Globe size={24} />,
-        details: 'TypeScript · JavaScript · PHP · Dart · Python · SQL',
+        details: 'JavaScript · TypeScript · Python · PHP · Dart · Java · SQL',
+    },
+    {
+        name: 'Security & Quality',
+        icon: <ShieldCheck size={24} />,
+        details: 'JWT · RBAC · OAuth2 · Automated Testing · OpenAPI / Swagger · Git & GitHub',
     },
 ]
 
@@ -47,7 +52,7 @@ export default function Skills() {
                     <h2 className="font-headline text-5xl font-bold text-white">Technical Expertise</h2>
                 </div>
 
-                <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+                <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
                     {skills.map((skill, idx) => (
                         <div key={idx} className="group p-6 bg-surface-container-low rounded-xl border border-outline-variant/10 text-center hover:bg-surface-container-high transition-all duration-300">
                             <div className="w-12 h-12 mx-auto mb-4 flex items-center justify-center rounded-full bg-primary/10 text-primary group-hover:bg-primary group-hover:text-on-primary-fixed transition-all duration-300">

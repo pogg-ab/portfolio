@@ -6,9 +6,9 @@ export default function Footer() {
           © 2026 Abel Legesse. Built with Architectural Depth.
         </div>
         <div className="flex items-center space-x-8">
-          <a className="text-slate-500 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="https://linkedin.com/in/abel-legesse-b9886428b" target="_blank">LinkedIn</a>
-          <a className="text-slate-500 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="https://github.com/pogg-ab" target="_blank">GitHub</a>
-          <a className="text-slate-500 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="#">Twitter</a>
+          <a className="text-slate-400 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="https://linkedin.com/in/abel-legesse-pog" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a className="text-slate-400 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="https://github.com/pogg-ab" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a className="text-slate-400 hover:text-primary transition-all duration-300 hover:-translate-y-1 font-body text-sm tracking-wide" href="mailto:abellegesse29@gmail.com">Email</a>
         </div>
       </div>
     </footer>
