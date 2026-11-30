@@ -80,9 +80,11 @@ const productionProjects: ProjectItem[] = [
     title: 'Minber Super App TV',
     category: 'Production Application',
     role: 'Backend & Admin Panel Engineer',
-    description: 'High-traffic media application on Google Play Store with co-developed backend infrastructure and a comprehensive CMS suite.',
-    tech: ['BACKEND', 'CMS SUITE', 'PLAY STORE'],
-    details: `Minber Super App TV (Play Store)\nBackend & Admin Panel Engineer\n\u2022 Co-developed the back-end infrastructure and CMS suite for a high-traffic media application.`
+    description: 'High-traffic media application on Google Play Store (10K+ downloads) with co-developed backend infrastructure and a comprehensive CMS suite.',
+    tech: ['BACKEND', 'CMS SUITE', '10K+ DOWNLOADS', 'PLAY STORE'],
+    link: 'https://play.google.com/store/search?q=minber+tv+super+app&c=apps&hl=en',
+    linkLabel: 'Play Store',
+    details: `Minber Super App TV (Play Store — 10K+ Downloads)\nBackend & Admin Panel Engineer\n\u2022 Co-developed the back-end infrastructure and CMS suite for a high-traffic media application with 10K+ downloads on Google Play.`
   },
   {
     title: 'EthioHijra',
